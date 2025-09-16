@@ -1,0 +1,31 @@
+{
+  "name": "sub-app-1",
+  "projectType": "application",
+  "sourceRoot": "apps/sub-app-1/src",
+  "targets": {
+    "build": {
+      "executor": "@nx/next:build",
+      "options": {
+        "outputPath": "dist/apps/sub-app-1"
+      }
+    },
+    "serve": {
+      "executor": "@nx/next:server",
+      "options": {
+        "buildTarget": "sub-app-1:build"
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "options": {
+        "lintFilePatterns": [
+          "apps/sub-app-1/**/*.ts",
+          "apps/sub-app-1/**/*.tsx",
+          "apps/sub-app-1/**/*.js",
+          "apps/sub-app-1/**/*.jsx"
+        ]
+      }
+    }
+  },
+  "tags": []
+}

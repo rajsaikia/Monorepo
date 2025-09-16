@@ -1,0 +1,35 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "preserve",
+    "noEmit": true,
+    "paths": {
+      "ui-components": [
+        "../../libs/ui-components/index.ts"
+      ],
+      "todo-app": [
+        "../../libs/todo-app/index.ts"
+      ],
+      "sub-app-2-components": [
+        "../../apps/sub-app-2/src/app/components/index.ts"
+      ]
+    },
+    "allowJs": true,
+    "incremental": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": [
+    "../../apps/sub-app-2/src/app/components/**/*.ts",
+    "../../apps/sub-app-2/src/app/components/**/*.tsx",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

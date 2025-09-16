@@ -1,0 +1,22 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/master-app-e2e"
+    },
+    {
+      "path": "./apps/master-app"
+    },
+    {
+      "path": "./apps/sub-app-1"
+    },
+    {
+      "path": "./apps/sub-app-2"
+    },
+    {
+      "path": "./apps/sub-app-3"
+    }
+  ]
+}

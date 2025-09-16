@@ -1,0 +1,91 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "preserve",
+    "noEmit": true,
+    "emitDeclarationOnly": false,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "todo-app": [
+        "../../libs/todo-app/index.ts"
+      ],
+      "ui-components": [
+        "../../libs/ui-components/index.ts"
+      ],
+      "sub-app-2-components": [
+        "../../apps/sub-app-2/src/app/components/index.ts"
+      ],
+      "@sub-app-1/dashboard": [
+        "../../apps/sub-app-1/src/app/dashboard/page.tsx"
+      ]
+    },
+    "types": [
+      "jest",
+      "node"
+    ],
+    "outDir": "dist",
+    "rootDir": "../../",
+    "tsBuildInfoFile": "dist/tsconfig.tsbuildinfo"
+  },
+  "include": [
+    "../../apps/master-app/.next/types/**/*.ts",
+    "../../dist/apps/master-app/.next/types/**/*.ts",
+    "../../libs/todo-app/**/*.ts",
+    "../../libs/todo-app/**/*.tsx",
+    "../../libs/ui-components/**/*.ts",
+    "../../libs/ui-components/**/*.tsx",
+    "../../apps/sub-app-2/src/app/components/**/*.ts",
+    "../../apps/sub-app-2/src/app/components/**/*.tsx",
+    "next-env.d.ts",
+    "src/**/*.js",
+    "src/**/*.jsx",
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "../../apps/sub-app-1/src/app/EmployeeForm.tsx",
+    "../../apps/sub-app-1/src/app/dashboard/page.tsx",
+    "../../apps/sub-app-2/src/app/marketing/page.tsx",
+    "../../apps/sub-app-3/src/app/portal/page.tsx",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "out-tsc",
+    "dist",
+    "node_modules",
+    "jest.config.ts",
+    "src/**/*.spec.ts",
+    "src/**/*.test.ts",
+    ".next",
+    "eslint.config.js",
+    "eslint.config.cjs",
+    "eslint.config.mjs"
+  ],
+  "references": [
+    {
+      "path": "../sub-app-3"
+    },
+    {
+      "path": "../sub-app-2"
+    },
+    {
+      "path": "../sub-app-1"
+    }
+  ]
+}
